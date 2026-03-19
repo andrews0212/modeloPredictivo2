@@ -1,0 +1,6 @@
+id,nombre,email,empresa,contraseña,esEmpleado,idRestaurante
+1,Juan Pérez,juan@empresa1.com,Tech Solutions,pass123,False,
+2,María López,maria@empresa2.com,Marketing Pro,pass123,False,
+3,Carlos Chef,carlos@rest.com,Grupo Hostelería,pass123,True,1.0
+4,Ana Dueña,ana@rest.com,Sabores SL,pass123,True,2.0
+5,Luis Cliente,luis@empresa1.com,Tech Solutions,pass123,False,

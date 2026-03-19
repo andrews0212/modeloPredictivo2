@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "nombre": "Juan Pérez",
+    "email": "juan@empresa1.com",
+    "empresa": "Tech Solutions",
+    "contraseña": "pass123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 2,
+    "nombre": "María López",
+    "email": "maria@empresa2.com",
+    "empresa": "Marketing Pro",
+    "contraseña": "pass123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 3,
+    "nombre": "Carlos Chef",
+    "email": "carlos@rest.com",
+    "empresa": "Grupo Hostelería",
+    "contraseña": "pass123",
+    "esEmpleado": true,
+    "idRestaurante": 1
+  },
+  {
+    "id": 4,
+    "nombre": "Ana Dueña",
+    "email": "ana@rest.com",
+    "empresa": "Sabores SL",
+    "contraseña": "pass123",
+    "esEmpleado": true,
+    "idRestaurante": 2
+  },
+  {
+    "id": 5,
+    "nombre": "Luis Cliente",
+    "email": "luis@empresa1.com",
+    "empresa": "Tech Solutions",
+    "contraseña": "pass123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  }
+]

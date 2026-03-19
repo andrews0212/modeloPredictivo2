@@ -1,0 +1,21 @@
+nohup: no se tendrá en cuenta la entrada
+INFO:     Started server process [254860]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60672 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60676 - "GET /predict?restaurante_id=1&top_k=10&week_start=2026-03-18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60680 - "GET /predict?restaurante_id=1&top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55118 - "GET /predict?restaurante_id=1&top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /predict?restaurante_id=2&top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /predict?restaurante_id=1&top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /predict?restaurante_id=2&top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /predict?restaurante_id=3&top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /predict?restaurante_id=4&top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /predict?restaurante_id=5&top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /predict?restaurante_id=6&top_k=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /predict?restaurante_id=1&top_k=10 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [254860]

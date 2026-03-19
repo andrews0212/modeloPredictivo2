@@ -1,0 +1,62 @@
+[
+  {
+    "id": null,
+    "idMenuDiario": 1,
+    "idPlato": 1
+  },
+  {
+    "id": null,
+    "idMenuDiario": 2,
+    "idPlato": 2
+  },
+  {
+    "id": null,
+    "idMenuDiario": 3,
+    "idPlato": 2
+  },
+  {
+    "id": null,
+    "idMenuDiario": 1,
+    "idPlato": 3
+  },
+  {
+    "id": null,
+    "idMenuDiario": 1,
+    "idPlato": 4
+  },
+  {
+    "id": null,
+    "idMenuDiario": 2,
+    "idPlato": 5
+  },
+  {
+    "id": null,
+    "idMenuDiario": 3,
+    "idPlato": 6
+  },
+  {
+    "id": null,
+    "idMenuDiario": 1,
+    "idPlato": 7
+  },
+  {
+    "id": null,
+    "idMenuDiario": 1,
+    "idPlato": 8
+  },
+  {
+    "id": null,
+    "idMenuDiario": 2,
+    "idPlato": 8
+  },
+  {
+    "id": null,
+    "idMenuDiario": 3,
+    "idPlato": 8
+  },
+  {
+    "id": null,
+    "idMenuDiario": 2,
+    "idPlato": 9
+  }
+]

@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "fecha": "2026-03-18",
+    "idRestaurante": {
+      "capacidadMaxima": 50,
+      "direccion": "Calle Mayor 1, Madrid",
+      "hibernateLazyInitializer": {},
+      "id": 1,
+      "idUsuario": {
+        "contraseña": "pass123",
+        "email": "carlos@rest.com",
+        "empresa": "Grupo Hostelería",
+        "esEmpleado": true,
+        "hibernateLazyInitializer": {},
+        "id": 3,
+        "nombre": "Carlos Chef"
+      },
+      "latitud": 40.41,
+      "longitud": -3.7,
+      "nombre": "El Buen Comer"
+    },
+    "urlImagen": "http://ejemplo.com/menu1.jpg",
+    "platos": null,
+    "precioMenu": 12.5
+  },
+  {
+    "id": 2,
+    "fecha": "2026-03-18",
+    "idRestaurante": {
+      "capacidadMaxima": 30,
+      "direccion": "Plaza Central 2, Madrid",
+      "hibernateLazyInitializer": {},
+      "id": 2,
+      "idUsuario": {
+        "contraseña": "pass123",
+        "email": "ana@rest.com",
+        "empresa": "Sabores SL",
+        "esEmpleado": true,
+        "hibernateLazyInitializer": {},
+        "id": 4,
+        "nombre": "Ana Dueña"
+      },
+      "latitud": 40.42,
+      "longitud": -3.69,
+      "nombre": "La Tapa Fina"
+    },
+    "urlImagen": "http://ejemplo.com/menu2.jpg",
+    "platos": null,
+    "precioMenu": 14.0
+  },
+  {
+    "id": 3,
+    "fecha": "2026-03-18",
+    "idRestaurante": {
+      "capacidadMaxima": 40,
+      "direccion": "Avenida Verde 3, Madrid",
+      "hibernateLazyInitializer": {},
+      "id": 3,
+      "idUsuario": {
+        "contraseña": "pass123",
+        "email": "carlos@rest.com",
+        "empresa": "Grupo Hostelería",
+        "esEmpleado": true,
+        "hibernateLazyInitializer": {},
+        "id": 3,
+        "nombre": "Carlos Chef"
+      },
+      "latitud": 40.43,
+      "longitud": -3.71,
+      "nombre": "Asador Vegano"
+    },
+    "urlImagen": "http://ejemplo.com/menu3.jpg",
+    "platos": null,
+    "precioMenu": 13.5
+  }
+]

@@ -1,0 +1,4 @@
+id,nombre,direccion,latitud,longitud,capacidadMaxima,idUsuario
+1,El Buen Comer,"Calle Mayor 1, Madrid",40.41,-3.7,50,3
+2,La Tapa Fina,"Plaza Central 2, Madrid",40.42,-3.69,30,4
+3,Asador Vegano,"Avenida Verde 3, Madrid",40.43,-3.71,40,3

@@ -1,0 +1,19 @@
+{
+  "trained_at_utc": "2026-03-18T08:55:33.289750+00:00",
+  "mae": 0.2806391296957331,
+  "n_rows": 5,
+  "feature_cols": [
+    "idRestaurante",
+    "plato_categoria",
+    "plato_tipoCocina",
+    "plato_nombre",
+    "n_valoraciones",
+    "dish_n",
+    "dish_mean",
+    "rest_n",
+    "rest_mean",
+    "global_mean"
+  ],
+  "api_base_url": "http://localhost:8080",
+  "bayes_m": 5.0
+}

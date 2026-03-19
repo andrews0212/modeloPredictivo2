@@ -1,0 +1,452 @@
+[
+  {
+    "id": 54,
+    "nombre": "Usuario 1",
+    "email": "user1@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 55,
+    "nombre": "Usuario 2",
+    "email": "user2@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 56,
+    "nombre": "Usuario 3",
+    "email": "user3@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 57,
+    "nombre": "Usuario 4",
+    "email": "user4@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 58,
+    "nombre": "Usuario 5",
+    "email": "user5@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 59,
+    "nombre": "Usuario 6",
+    "email": "user6@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 60,
+    "nombre": "Usuario 7",
+    "email": "user7@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 61,
+    "nombre": "Usuario 8",
+    "email": "user8@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 62,
+    "nombre": "Usuario 9",
+    "email": "user9@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 63,
+    "nombre": "Usuario 10",
+    "email": "user10@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 64,
+    "nombre": "Usuario 11",
+    "email": "user11@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 65,
+    "nombre": "Usuario 12",
+    "email": "user12@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 66,
+    "nombre": "Usuario 13",
+    "email": "user13@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 67,
+    "nombre": "Usuario 14",
+    "email": "user14@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 68,
+    "nombre": "Usuario 15",
+    "email": "user15@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 69,
+    "nombre": "Usuario 16",
+    "email": "user16@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 70,
+    "nombre": "Usuario 17",
+    "email": "user17@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 71,
+    "nombre": "Usuario 18",
+    "email": "user18@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 72,
+    "nombre": "Usuario 19",
+    "email": "user19@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 73,
+    "nombre": "Usuario 20",
+    "email": "user20@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 74,
+    "nombre": "Usuario 21",
+    "email": "user21@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 75,
+    "nombre": "Usuario 22",
+    "email": "user22@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 76,
+    "nombre": "Usuario 23",
+    "email": "user23@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 77,
+    "nombre": "Usuario 24",
+    "email": "user24@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 78,
+    "nombre": "Usuario 25",
+    "email": "user25@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 79,
+    "nombre": "Usuario 26",
+    "email": "user26@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 80,
+    "nombre": "Usuario 27",
+    "email": "user27@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 81,
+    "nombre": "Usuario 28",
+    "email": "user28@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 82,
+    "nombre": "Usuario 29",
+    "email": "user29@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 83,
+    "nombre": "Usuario 30",
+    "email": "user30@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 84,
+    "nombre": "Usuario 31",
+    "email": "user31@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 85,
+    "nombre": "Usuario 32",
+    "email": "user32@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 86,
+    "nombre": "Usuario 33",
+    "email": "user33@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 87,
+    "nombre": "Usuario 34",
+    "email": "user34@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 88,
+    "nombre": "Usuario 35",
+    "email": "user35@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 89,
+    "nombre": "Usuario 36",
+    "email": "user36@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 90,
+    "nombre": "Usuario 37",
+    "email": "user37@example.com",
+    "empresa": "Innova S.A.",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 91,
+    "nombre": "Usuario 38",
+    "email": "user38@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 92,
+    "nombre": "Usuario 39",
+    "email": "user39@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 93,
+    "nombre": "Usuario 40",
+    "email": "user40@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 94,
+    "nombre": "Usuario 41",
+    "email": "user41@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 95,
+    "nombre": "Usuario 42",
+    "email": "user42@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 96,
+    "nombre": "Usuario 43",
+    "email": "user43@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 97,
+    "nombre": "Usuario 44",
+    "email": "user44@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 98,
+    "nombre": "Usuario 45",
+    "email": "user45@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 99,
+    "nombre": "Usuario 46",
+    "email": "user46@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 100,
+    "nombre": "Usuario 47",
+    "email": "user47@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 101,
+    "nombre": "Usuario 48",
+    "email": "user48@example.com",
+    "empresa": "TechCorp",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": true,
+    "idRestaurante": null
+  },
+  {
+    "id": 102,
+    "nombre": "Usuario 49",
+    "email": "user49@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  },
+  {
+    "id": 103,
+    "nombre": "Usuario 50",
+    "email": "user50@example.com",
+    "empresa": "Global Solutions",
+    "contraseña": "hash_generico_123",
+    "esEmpleado": false,
+    "idRestaurante": null
+  }
+]

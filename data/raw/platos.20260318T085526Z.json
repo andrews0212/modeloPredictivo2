@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Macarrones con tomate",
+    "categoria": "Primero",
+    "tipoCocina": "Italiana"
+  },
+  {
+    "id": 2,
+    "nombre": "Ensalada Mixta",
+    "categoria": "Primero",
+    "tipoCocina": "Mediterránea"
+  },
+  {
+    "id": 3,
+    "nombre": "Sopa de fideos",
+    "categoria": "Primero",
+    "tipoCocina": "Tradicional"
+  },
+  {
+    "id": 4,
+    "nombre": "Pollo Asado con patatas",
+    "categoria": "Segundo",
+    "tipoCocina": "Tradicional"
+  },
+  {
+    "id": 5,
+    "nombre": "Merluza a la plancha",
+    "categoria": "Segundo",
+    "tipoCocina": "Mediterránea"
+  },
+  {
+    "id": 6,
+    "nombre": "Hamburguesa vegetal",
+    "categoria": "Segundo",
+    "tipoCocina": "Vegetariana"
+  },
+  {
+    "id": 7,
+    "nombre": "Flan casero",
+    "categoria": "Postre",
+    "tipoCocina": "Tradicional"
+  },
+  {
+    "id": 8,
+    "nombre": "Fruta del tiempo",
+    "categoria": "Postre",
+    "tipoCocina": "Saludable"
+  },
+  {
+    "id": 9,
+    "nombre": "Tarta de queso",
+    "categoria": "Postre",
+    "tipoCocina": "Internacional"
+  }
+]

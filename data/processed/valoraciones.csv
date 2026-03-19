@@ -1,0 +1,6 @@
+id,idUsuario,idRestaurante,idPlato,puntuacion,comentario
+1,1,1,4,5,"El pollo estaba en su punto perfecto, muy jugoso."
+2,2,2,5,4,"Muy buena merluza, aunque me hubiera gustado un poco más de guarnición."
+3,5,3,6,5,La mejor hamburguesa vegetal que he probado.
+4,1,1,7,3,"El flan estaba bien, pero me pareció de bote."
+5,2,2,9,5,"La tarta de queso es espectacular, 100% recomendada."

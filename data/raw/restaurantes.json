@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "nombre": "El Buen Comer",
+    "direccion": "Calle Mayor 1, Madrid",
+    "latitud": 40.41,
+    "longitud": -3.7,
+    "capacidadMaxima": 50,
+    "idUsuario": 3
+  },
+  {
+    "id": 2,
+    "nombre": "La Tapa Fina",
+    "direccion": "Plaza Central 2, Madrid",
+    "latitud": 40.42,
+    "longitud": -3.69,
+    "capacidadMaxima": 30,
+    "idUsuario": 4
+  },
+  {
+    "id": 3,
+    "nombre": "Asador Vegano",
+    "direccion": "Avenida Verde 3, Madrid",
+    "latitud": 40.43,
+    "longitud": -3.71,
+    "capacidadMaxima": 40,
+    "idUsuario": 3
+  }
+]

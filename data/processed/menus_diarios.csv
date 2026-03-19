@@ -1,0 +1,4 @@
+id,fecha,urlImagen,precioMenu,idRestaurante.capacidadMaxima,idRestaurante.direccion,idRestaurante,idRestaurante.idUsuario.contraseña,idRestaurante.idUsuario.email,idRestaurante.idUsuario.empresa,idRestaurante.idUsuario.esEmpleado,idRestaurante.idUsuario.id,idRestaurante.idUsuario.nombre,idRestaurante.latitud,idRestaurante.longitud,idRestaurante.nombre
+1,2026-03-18,http://ejemplo.com/menu1.jpg,12.5,50,"Calle Mayor 1, Madrid",1,pass123,carlos@rest.com,Grupo Hostelería,True,3,Carlos Chef,40.41,-3.7,El Buen Comer
+2,2026-03-18,http://ejemplo.com/menu2.jpg,14.0,30,"Plaza Central 2, Madrid",2,pass123,ana@rest.com,Sabores SL,True,4,Ana Dueña,40.42,-3.69,La Tapa Fina
+3,2026-03-18,http://ejemplo.com/menu3.jpg,13.5,40,"Avenida Verde 3, Madrid",3,pass123,carlos@rest.com,Grupo Hostelería,True,3,Carlos Chef,40.43,-3.71,Asador Vegano

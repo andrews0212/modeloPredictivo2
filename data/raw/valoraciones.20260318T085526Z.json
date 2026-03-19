@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "idUsuario": 1,
+    "idRestaurante": 1,
+    "idPlato": 4,
+    "puntuacion": 5,
+    "comentario": "El pollo estaba en su punto perfecto, muy jugoso."
+  },
+  {
+    "id": 2,
+    "idUsuario": 2,
+    "idRestaurante": 2,
+    "idPlato": 5,
+    "puntuacion": 4,
+    "comentario": "Muy buena merluza, aunque me hubiera gustado un poco más de guarnición."
+  },
+  {
+    "id": 3,
+    "idUsuario": 5,
+    "idRestaurante": 3,
+    "idPlato": 6,
+    "puntuacion": 5,
+    "comentario": "La mejor hamburguesa vegetal que he probado."
+  },
+  {
+    "id": 4,
+    "idUsuario": 1,
+    "idRestaurante": 1,
+    "idPlato": 7,
+    "puntuacion": 3,
+    "comentario": "El flan estaba bien, pero me pareció de bote."
+  },
+  {
+    "id": 5,
+    "idUsuario": 2,
+    "idRestaurante": 2,
+    "idPlato": 9,
+    "puntuacion": 5,
+    "comentario": "La tarta de queso es espectacular, 100% recomendada."
+  }
+]
